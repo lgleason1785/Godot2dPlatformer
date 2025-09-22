@@ -1,0 +1,4 @@
+[gd_resource type="TileSet" format=3 uid="uid://dh36k4rc6getd"]
+
+[resource]
+tile_size = Vector2i(18, 18)
